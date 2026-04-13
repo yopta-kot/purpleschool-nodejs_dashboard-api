@@ -1,0 +1,17 @@
+# dependencies
+/node_modules
+
+# IDE
+/.idea
+
+# misc
+npm-debug.log
+.DS_Store
+
+# other
+/dist
+/.clinic
+/.env
+/prisma/dev.db
+/src/generated/prisma
+/coverage
